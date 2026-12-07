@@ -1,11 +1,11 @@
 # Portal de Recursos Digitais - ISCED-Huíla
 
-Repositório colaborativo para organizar informações curriculares e guias de apoio aos estudantes da Licenciatura em Informática Educativa do ISCED-Huíla.
+Criámos este repositório na Ficha Prática 1 de Programação VI. Aqui vamos juntar a informação das disciplinas e um guia de apoio para os estudantes de Informática Educativa do ISCED-Huíla.
 
-## Equipa
+## Grupo
 
-| Papel | Nome | Branch |
+| Nome | Papel | Branch |
 |---|---|---|
-| Estudante A (Gestor / Revisor) | Nelson Matete | `main` |
-| Estudante B (Dev. Dados Curriculares) | Atanásio Marcelino | `feat/lista-disciplinas` |
-| Estudante C (Dev. Documentação) | (nome do 3.º elemento) | `feat/guia-estudante` |
+| Nelson Matete | Gestor e revisor | `main` |
+| Atanásio Marcelino | Dados curriculares | `feat/lista-disciplinas` |
+| Dionísia Campos (Isia) | Documentação | `feat/guia-estudante` |
