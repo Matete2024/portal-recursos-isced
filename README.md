@@ -7,5 +7,5 @@ Criámos este repositório na Ficha Prática 1 de Programação VI. Aqui vamos j
 | Nome | Papel | Branch |
 |---|---|---|
 | Nelson Matete | Gestor e revisor | `main` |
-| Atanásio Marcelino | Dados curriculares | `feat/lista-disciplinas` |
+| Atanásio Marcelino José Kalussendo | Dados curriculares | `feat/lista-disciplinas` |
 | Dionísia Campos (Isia) | Documentação | `feat/guia-estudante` |
