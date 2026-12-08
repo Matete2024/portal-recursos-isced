@@ -1,4 +1,4 @@
-# Portal de Recursos Digitais - ISCED-Huíla
+# Repositório de Informática Educativa - Lubango
 
 Criámos este repositório na Ficha Prática 1 de Programação VI. Aqui vamos juntar a informação das disciplinas e um guia de apoio para os estudantes de Informática Educativa do ISCED-Huíla.
 
