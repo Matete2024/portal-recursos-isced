@@ -1,4 +1,4 @@
-# Portal Académico Oficial - ISCED-Huíla
+# Portal Académico de Informática Educativa - ISCED-Huíla, Lubango
 
 Criámos este repositório na Ficha Prática 1 de Programação VI. Aqui vamos juntar a informação das disciplinas e um guia de apoio para os estudantes de Informática Educativa do ISCED-Huíla.
 
